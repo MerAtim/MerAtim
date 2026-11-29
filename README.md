@@ -212,9 +212,9 @@ No tiene servidor intermedio: la app habla directo con los web services de ARCA,
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=MerAtim&theme=tokyonight&hide_border=true&timezone=America/Argentina/Buenos_Aires" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=MerAtim&theme=default&hide_border=true&timezone=America/Argentina/Buenos_Aires" />
-  <img src="https://streak-stats.demolab.com/?user=MerAtim&theme=tokyonight&hide_border=true&timezone=America/Argentina/Buenos_Aires" alt="GitHub streak" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=MerAtim&theme=tokyonight&hide_border=true&timezone=America/Argentina/Buenos_Aires&v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=MerAtim&theme=default&hide_border=true&timezone=America/Argentina/Buenos_Aires&v=2" />
+  <img src="https://streak-stats.demolab.com/?user=MerAtim&theme=tokyonight&hide_border=true&timezone=America/Argentina/Buenos_Aires&v=2" alt="GitHub streak" />
 </picture>
 
 </div>
