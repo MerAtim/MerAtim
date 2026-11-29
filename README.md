@@ -107,7 +107,7 @@ No tiene servidor intermedio: la app habla directo con los web services de ARCA,
 </details>
 
 <details open>
-<summary><b>Backend & Frameworks</b></summary>
+
 <br>
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
