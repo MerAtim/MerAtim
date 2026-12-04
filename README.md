@@ -201,14 +201,14 @@ No tiene servidor intermedio: la app habla directo con los web services de ARCA,
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MerAtim&theme=tokyonight&hide_border=true&count_private=true&show_icons=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=MerAtim&theme=default&hide_border=true&count_private=true&show_icons=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MerAtim&theme=tokyonight&hide_border=true&count_private=true&show_icons=true" alt="GitHub stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MerAtim/MerAtim/output/stats/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MerAtim/MerAtim/output/stats/stats.svg" />
+  <img height="170" src="https://raw.githubusercontent.com/MerAtim/MerAtim/output/stats/stats-dark.svg" alt="GitHub stats" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MerAtim&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MerAtim&theme=default&hide_border=true&layout=compact&langs_count=8" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MerAtim&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="Most used languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MerAtim/MerAtim/output/stats/top-langs-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MerAtim/MerAtim/output/stats/top-langs.svg" />
+  <img height="170" src="https://raw.githubusercontent.com/MerAtim/MerAtim/output/stats/top-langs-dark.svg" alt="Most used languages" />
 </picture>
 
 <picture>
