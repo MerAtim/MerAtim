@@ -254,7 +254,7 @@ No tiene servidor intermedio: la app habla directo con los web services de ARCA,
 
 <div align="center">
 
-[![Song Badge](https://img.shields.io/badge/Listening%20to-Chaque%C3%B1o%20Palavecino%20%E2%80%A2%20El%20Canto%20del%20Tero%20Tero-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/intl-es/track/20lcse3CtLWq7FISLJfic2)
+[![Song Badge](https://img.shields.io/badge/Listening%20to-Tina%20Turner%20%E2%80%A2%20The%20Best-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/intl-es/track/6pPWRBubXOBAHnjl5ZIujB)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=24" width="100%" />
 
